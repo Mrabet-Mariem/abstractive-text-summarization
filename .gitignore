@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+*.key
+kaggle.json
+data/
+datasets/
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+test_predictions.csv
